@@ -1,3 +1,53 @@
+🚀 Java Backend Interview Experience: Two Technical Rounds, One Big Lesson!  
+  
+Recently, I came across a Java Backend interview experience shared by a developer who went through two technical rounds.  
+  
+The interview covered Core Java, concurrency, microservices, Kafka, Kubernetes, and real-world production scenarios.  
+  
+Here are the questions discussed, which can help fellow Java developers prepare for similar opportunities.  
+  
+🔹 Round 1 – Coding, Concurrency, Microservices & Kubernetes  
+  
+1. Merge Intervals: Given `[[1,3],[5,8]]` and a new interval` [2,6],` insert it and merge overlapping intervals.  
+2. Explain Java memory management: Weak, Soft, and Strong References.  
+3. What is the difference between CompletableFuture.runAsync() and supplyAsync()?  
+4. Explain Kubernetes liveness vs readiness probes. How do they work with multiple replicas, and how would you configure them?  
+5. How does Google Cloud IAM differ from Azure Active Directory?  
+6. How do you implement idempotency in event-driven microservices consuming Kafka events?  
+7. What is Kafka backpressure, and how do you handle situations where producers outpace consumers?  
+8. How do you handle failures and retries in REST calls between microservices?  
+9. How would you upgrade a microservice with zero downtime and no impact on consumers?  
+10. What are Spring Profiles, and how do they help in microservice setups?  
+11. What happens internally when a thread enters and exits a synchronized block?  
+12. Live Coding: Write the business logic for a given controller.  
+  
+🔹 Round 2 – Project Deep Dive & Core Java  
+  
+1. Walk me through your current project.  
+2. What is a connection pool, and why does it matter?  
+3. What are the key features introduced in Java 11 and Java 17, particularly Records and Sealed Classes?  
+4. The database works in the development environment but crashes in QA. How would you debug and fix it?  
+5. How does @Transactional work internally?  
+6. Code Review: A batch migration service uses a cached map, a thread pool, and Kafka. What potential issues would you identify?  
+7. Which AI tools have you used?  
+  
+💡 Key Takeaways  
+  
+The interview highlights some important preparation areas:  
+  
+* Know your projects end to end. Interviewers can dig into every line of your resume.  
+* Understand trade-offs instead of just memorizing definitions.  
+* Be comfortable with concurrency, shared mutable state, and thread-pool management.  
+* Understand Kafka delivery guarantees, retries, and failure handling.  
+* Practice reviewing code and identifying production-level issues.  
+* Prepare to explain how things work internally, especially Spring transactions and Java concurrency.
+
+
+
+
+
+---
+
 🚀 Java Full Stack Developer Interview Experience | 3 Rounds | Java | Spring Boot | Microservices | React.js | AWS  
   
 The process consisted of 3 rounds, testing technical fundamentals, hands-on coding, project architecture, and techno-managerial skills.  
