@@ -238,3 +238,93 @@ I wanted to share my experience along with the questions that were asked.
 20. Write a query to fetch all employees who have a salary more than the average of all employees' salaries. 
 21. Find the first unique character, and its index. ex- String input = ‘hackathon’;
 If anyone is preparing for Java Backend Developer interviews, these questions might be helpful.
+
+
+---
+
+🚀 Capgemini Interview Experience (Java Backend Developer | 4–6 Years Experience)  
+  
+Recently attended a technical interview for a Java Backend Developer position at Capgemini. Sharing the questions that were discussed during the interview. Hope it helps others preparing for similar roles.  
+  
+📌 Technical Interview Questions  
+  
+1. Explain Singleton Design Pattern.  
+  
+2. How can Singleton Pattern be broken?  
+  
+* Reflection  
+* Serialization/Deserialization  
+* Cloning  
+* Multiple Class Loaders  
+  
+3. How can you prevent Singleton from being broken?  
+  
+4. Write Singleton implementation in Java.  
+  
+5. Explain HashMap internal working in detail.  
+  
+6. Why is hashCode() important in HashMap?  
+  
+7. What happens when two objects have the same hashCode?  
+  
+8. What is the default initial capacity and load factor?  
+  
+9. What happens during HashMap resizing?  
+  
+10. Why was LinkedList replaced with Red-Black Tree in Java 8?  
+  
+11. Query Optimization Techniques.  
+  
+12. How do you identify slow SQL queries?  
+  
+13. Why should SELECT * be avoided in production queries?  
+  
+14. Difference between BeanFactory and ApplicationContext.  
+  
+15. Why is ApplicationContext preferred in Spring Boot?  
+  
+16. Explain @Transactional annotation.  
+  
+17. What happens internally when @Transactional is used?  
+  
+18. Why is Saga Pattern needed?  
+  
+19. Explain Saga Pattern with a real-world example.  
+  
+20. When would you choose Saga over distributed transactions?  
+  
+21. Explain the Garbage Collection lifecycle.  
+  
+22. How does an object become eligible for Garbage Collection?  
+  
+23. Difference between Minor GC and Major GC.  
+  
+24. What is Blue-Green Deployment?  
+  
+25. How does Docker help with environment consistency?  
+  
+26. What are the benefits of containerization in Microservices architecture?  
+  
+📌 Coding Question  
+  
+Rotate Array  
+  
+Input:  
+  
+```java  
+[1,2,3,4,5,6,7]  
+k = 3  
+```  
+  
+Output:  
+  
+```java  
+[5,6,7,1,2,3,4]  
+```  
+  
+Follow-up Questions:  
+  
+* Time Complexity?  
+* Space Complexity?  
+* Can you solve it without using extra array?  
+* Can you solve it using Reversal Algorithm?

@@ -1,3 +1,44 @@
+🎯 Deloitte SDE2 (Java) Interview Experience | Technical Rounds & Preparation Questions  
+  
+Preparing for an SDE2 Java Developer role at Deloitte? Here are some commonly discussed interview questions covering DSA, Core Java, Spring Boot, SQL, and system design.  
+  
+Round 1 – Online Assessment  
+  
+* Find the first non-repeating character in a string.  
+* Detect a cycle in a linked list.  
+* MCQs on OOP, exception handling, DBMS normalization, and aptitude.  
+  
+Round 2 – Core Java & DSA  
+  
+* Difference between == and equals().  
+* Why should equals() and hashCode() be overridden together?  
+* How does HashMap work internally? What’s new in Java 8?  
+* HashMap vs LinkedHashMap vs TreeMap.  
+* Explain the four pillars of OOP with real-world examples.  
+* Interface vs Abstract Class.  
+* Method Overloading vs Method Overriding.  
+* Two Sum problem.  
+* What is the Diamond Problem in Java?  
+  
+Round 3 – Spring Boot, SQL & Design  
+  
+* What is Dependency Injection? Why prefer constructor injection?  
+* Default Spring Bean scopes.  
+* @Component vs @Service vs @Repository vs @Controller.  
+* What is the N+1 query problem in Hibernate?  
+* @Transactional: REQUIRED vs REQUIRES_NEW.  
+* What is idempotency in REST APIs?  
+* Design a rate limiter for an API.  
+* synchronized vs ReentrantLock.  
+  
+Round 4 – Managerial / HR  
+  
+* Walk me through a challenging bug you fixed.  
+* Why Deloitte?  
+* Tell me about a technical disagreement with a teammate.  
+* What questions do you have for the interviewer?
+---
+
 🚀 Deloitte USI Java Full-Stack Interview Experience | Round 2 | 4+ YOE  
   
 Think Java interviews are only about Core Java and Spring Boot? Think again! 👀  
