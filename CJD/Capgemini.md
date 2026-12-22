@@ -1,3 +1,33 @@
+🚀 Capgemini Interview Experience | Java, Spring Boot & Microservices | Technical Interview Questions  
+  
+📌 1️⃣ Core Java & Advanced Java  
+  
+1. If two different objects have the same hashCode() but different equals() results, how does HashMap store and retrieve those objects internally?  
+2. What happens when a mutable object is used as a key in a HashMap, and one of its fields involved in hashCode() is modified after insertion?  
+3. Given a list of Employee objects, how would you find the second-highest salary without sorting the entire collection?  
+4. If a parent class constructor calls an overridable method, and the child class overrides it, what happens during object initialization?  
+5. How would you design a thread-safe Singleton that supports serialization, reflection, and cloning restrictions?  
+  
+🌱 2️⃣ Spring Boot  
+  
+6. Two Spring beans depend on each other through constructor injection. How would Spring handle this circular dependency, and how would you redesign the implementation?  
+7. You have multiple implementations of an interface, and each implementation must be selected dynamically based on a request parameter. How would you design this using Spring Boot?  
+8. Why does calling a @Transactional method from another method within the same class sometimes fail to start a new transaction?  
+9. Your application has multiple @Configuration classes defining beans with the same name. How would Spring resolve this conflict, and how would you prevent unexpected bean overriding?  
+10. How would you implement a custom Spring Boot starter that automatically configures logging, authentication, and common exception handling across multiple applications?  
+11. An API returns HTTP 200 even though the business operation failed. How would you design a consistent exception-handling and response mechanism across the entire application?  
+  
+⚙️ 3️⃣ Microservices – Architecture & Distributed Systems  
+  
+12. An order service successfully saves an order, but the payment service becomes unavailable before payment confirmation. How would you maintain consistency across both services?  
+13. Two microservices update the same business entity independently, resulting in inconsistent data. How would you design a solution without introducing a shared database?  
+14. An API Gateway forwards requests to multiple microservices. One downstream service becomes unavailable, causing failures across the entire application. How would you isolate the failure?  
+15. How would you handle duplicate Kafka messages when a consumer processes the same business event multiple times?
+
+
+
+---
+
 🚀 Capgemini Java Developer Interview Experience | 5+ Years of Experience  
   
 Preparing for a Java Backend Developer interview? Here are some questions asked in a recent Capgemini interview experience shared by a fellow developer. 👇  

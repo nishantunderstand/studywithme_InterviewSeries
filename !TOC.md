@@ -1,35 +1,84 @@
-- [ ] [[Revise Topic]]
----
-- [x] [[Airtel Payment Bank]]
-- [x] [[Accenture]]  
-- [x] [[Altimetrik]]  
-- [x] [[Americian Express]]  
-- [x] [[Barclays]]  
-- [x] [[Bravura Solutions]]  
-- [x] [[Capgemini]]  
-- [x] [[Citi Bank]]  
-- [x] [[Cognizant]]  
-- [x] [[Comviva]]  
-- [x] [[Datatex]]  
-- [x] [[Delhivery]]  
-- [x] [[Deloitte]]  
-- [x] [[EPAM]]  
-- [x] [[EY]]  
-- [x] [[Flipkart]]  
-- [x] [[Honey Bee]]
-- [x] [[HCL]]  
-- [x] [[Infosys]]  
-- [x] [[IntraEdge]]  
-- [x] [[JPMorgan]]  
-- [x] [[Logixal]]  
-- [x] [[MasterCard]]  
-- [x] [[Mphasis]]  
-- [x] [[NTT DATA]]  
-- [x] [[Nagaro]]  
-- [ ] [[Optum]]  
-- [ ] [[Oracle]]  
-- [ ] [[PhonePe]]  
-- [ ] [[Synchron]]  
-- [ ] [[Tech Mahindra]]  
-- [ ] [[Wissen]]  
-- [ ] [[z Other Miscellanous]]
+- Accenture
+- ACL
+- AI Interview KARAT
+- AI Interview Portal HackerRank
+- AI Interview Portal HIPERBRAIN
+- AI Interview Portal HYRGPT AI
+- AI Interview Portal Intervue
+- AI Interview Portal WIPRO WEGA
+- Airtel Payment Bank
+- Akamai
+- Altimetrik
+- Amazon
+- Americian Express
+- Bajaj Finance
+- Barclays
+- BDO
+- Birlasoft
+- Bitwise
+- Blueprine
+- Bravura Solutions
+- Capgemini
+- CapitalOne
+- Charter Global
+- Citi Bank
+- Cognizant
+- Comviva
+- Crunchyroll
+- Datatex
+- Delhivery
+- Deloitte
+- Ditto
+- EPAM
+- EY
+- Flipkart
+- Genpact
+- Goldman Sachs
+- Google
+- Happiest Minds
+- HCL
+- HCLTech
+- Honey Bee
+- Hotfoot
+- HSBC
+- Hughes Systique Corporation
+- i-exceed
+- Infosys
+- IntraEdge
+- Intuit
+- JPMorgan
+- Kotak Mahindra Bank
+- KPMG
+- KukuFM
+- LinkedIn
+- Logixal
+- M2P Fintech
+- MasterCard
+- micro1
+- Mphasis
+- MUFG
+- Nagaro
+- NavajNa
+- NTT DATA
+- Optum
+- Oracle
+- PayPal
+- PhonePe
+- PwC
+- README
+- Swiggy
+- Synchron
+- Synchrony
+- Tata Nexarc
+- TCS Agentic AI
+- TCS
+- Tech Mahindra
+- Uber
+- UnClassified
+- Virtuasa
+- VISA
+- Walmart
+- Wells Fargo
+- Wissen
+- Zemoso
+- Zensar
